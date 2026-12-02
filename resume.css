@@ -29,3 +29,6 @@
 
 /* Concise skill rows: label and content share one line where space permits. */
 .skills-list>div{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}.skills-list dt{flex:0 0 112px;margin:0}.skills-list dd{min-width:0}@media(max-width:600px){.skills-list>div{gap:6px;flex-wrap:wrap}.skills-list dt{flex-basis:auto}.skills-list dd{flex:1 1 160px}}
+
+/* Award dates stay inline with their award, rather than in a separate column. */
+.awards-list li{display:block;margin-bottom:6px}
